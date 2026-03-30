@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+        }
+        .resume {
+            width: 650px;
+            margin: 20px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        h1 {
+            color: #4facfe;
+            text-align: center;
+        }
+        h3 {
+            border-bottom: 2px solid #4facfe;
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume">
+
+    <h1>{{ name }}</h1>
+
+    <p><b>Email:</b> {{ email }}</p>
+    <p><b>Phone:</b> {{ phone }}</p>
+
+    <h3>Objective</h3>
+    <p>{{ objective }}</p>
+
+    <h3>Summary</h3>
+    <p>{{ summary }}</p>
+
+    <h3>Skills</h3>
+    <ul>
+        {% for skill in skills %}
+        <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Projects</h3>
+    <p>{{ projects }}</p>
+
+    <h3>Education</h3>
+    <p>{{ education }}</p>
+
+    <h3>Achievements</h3>
+    <p>{{ achievements }}</p>
+
+    <h3>Languages</h3>
+    <p>{{ languages }}</p>
+
+    <h3>Hobbies</h3>
+    <p>{{ hobbies }}</p>
+
+</div>
+
+</body>
+</html>
